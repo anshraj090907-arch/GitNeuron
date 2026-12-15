@@ -283,8 +283,8 @@ Developed by students of **Computer Science & Engineering (AI)**, ABES Institute
 | Name | Roll No. |
 |---|---|
 | Ansh Raj Saxena | 2502901520059 |
-| Anshika Baghel | 2502901520064 |
 | Anshika Jangid | 2502901520065 |
+| Anshika Baghel | 2502901520064 |
 | Arjun Pratap Banerji | 2502901520072 |
 
 ## License
